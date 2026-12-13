@@ -1,7 +1,8 @@
 # ASHFALL LEDGER — Every tile you hold is a debt the ash collects
 
-[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/skykc/best-turn-based-tactics-game-20261213-1600/rank.svg)](https://make.fun/c/best-turn-based-tactics-game-20261213-1600)
-[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/skykc/best-turn-based-tactics-game-20261213-1600/reward.svg)](https://make.fun/c/best-turn-based-tactics-game-20261213-1600)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/skykc/best-turn-based-tactics-game-20261213-1600/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/skykc/best-turn-based-tactics-game-20261213-1600/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 A complete turn-based tactics campaign in the browser: six named heroes of
 the Ledger Company retake six ash-drowned districts from the Ashen Covenant,
@@ -43,3 +44,5 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 Screenshots are real renders of the game's own code (`?shot=cover|play|preview|end&seed=1`, see `shots.json`).
 
 MIT licensed. Built for the make.fun turn-based tactics bounty.
+
+Entered on [make.fun](https://make.fun/?ref=6en97dxm).
